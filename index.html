@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHUC DUC HANDMADE</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+header {
+    background: #6a1b9a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+.product {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.product img {
+    width: 350px;
+    border-radius: 12px;
+}
+.product-info {
+    flex: 1;
+}
+.price {
+    color: red;
+    font-size: 28px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+button {
+    background: #ee4d2d;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover {
+    background: #d84315;
+}
+.form-box {
+    margin-top: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+.submit-btn {
+    width: 100%;
+    background: #6a1b9a;
+}
+.submit-btn:hover {
+    background: #4a148c;
+}
+</style>
+</head>
+<body>
+
+<header>PHUC DUC HANDMADE</header>
+
+<div class="container">
+    <div class="product">
+        <img src="https://via.placeholder.com/350x350.png?text=San+pham" alt="Sản phẩm">
+        <div class="product-info">
+            <h2>Chậu Hoa Handmade Kẽm Nhung</h2>
+            <p>Sản phẩm handmade tinh tế, phù hợp trang trí bàn làm việc và làm quà tặng.</p>
+            <div class="price">250.000đ</div>
+            <button onclick="showForm()">Đặt hàng ngay</button>
+        </div>
+    </div>
+
+    <div class="form-box" id="orderForm">
+        <h2>Thông tin đặt hàng</h2>
+        <form onsubmit="submitOrder(event)">
+            <label>Họ và tên</label>
+            <input type="text" required>
+
+            <label>Số điện thoại</label>
+            <input type="tel" required>
+
+            <label>Địa chỉ nhận hàng</label>
+            <input type="text" required>
+
+            <label>Ghi chú</label>
+            <textarea rows="4"></textarea>
+
+            <button class="submit-btn" type="submit">Xác nhận đặt hàng</button>
+        </form>
+    </div>
+</div>
+
+<script>
+function showForm() {
+    document.getElementById('orderForm').style.display = 'block';
+    window.scrollTo({
+        top: document.getElementById('orderForm').offsetTop,
+        behavior: 'smooth'
+    });
+}
+
+function submitOrder(event) {
+    event.preventDefault();
+    alert("Đặt hàng thành công! Chúng tôi sẽ liên hệ với bạn sớm.");
+}
+</script>
+
+</body>
+</html>
